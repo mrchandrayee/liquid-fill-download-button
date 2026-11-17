@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080a11">
+<title>Download Button — Liquid Fill Animation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="page">
+  <header class="heading">
+    <h1>Download Button</h1>
+    <p>Liquid Fill Animation</p>
+  </header>
+
+  <section class="demo-grid" aria-label="Download button animation examples">
+    <article class="demo-card" data-demo="primary">
+      <div class="demo-row">
+        <div class="brim" data-state="idle">
+          <button class="brim__btn brim__btn--wide" type="button" data-download>
+            <span class="brim__label">
+              <span data-lab="idle">Download</span>
+              <span data-lab="work">Downloading</span>
+              <span data-lab="done">Open file</span>
+            </span>
+            <span class="brim__well" aria-hidden="true">
+              <span class="brim__liquid"><span class="brim__fill"></span></span>
+              <span class="brim__stream"></span>
+              <svg class="brim__arrow" viewBox="0 0 24 24" aria-hidden="true">
+                <path class="brim__stem" d="M12 3v12"/>
+                <path class="brim__leg brim__leg--l" d="m5.5 10 6.5 6.5"/>
+                <path class="brim__leg brim__leg--r" d="m18.5 10-6.5 6.5"/>
+              </svg>
+              <svg class="brim__check" viewBox="0 0 24 24" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg>
+            </span>
+          </button>
+        </div>
+        <button class="brim-icon" type="button" data-download aria-label="Download file">
+          <span class="icon-download">↓</span><span class="icon-check">✓</span>
+        </button>
+      </div>
+      <div class="card-caption"><span>01</span> PRIMARY · LIQUID CHECK</div>
+    </article>
+
+    <article class="demo-card" data-demo="compact">
+      <div class="demo-row">
+        <button class="brim-square" type="button" data-download aria-label="Download file">
+          <span class="square-arrow">↓</span><span class="square-check">✓</span>
+          <span class="square-liquid"></span>
+        </button>
+        <div class="brim brim--dark" data-state="idle">
+          <button class="brim__btn brim__btn--dark" type="button" data-download>
+            <span class="brim__label">
+              <span data-lab="idle">Download</span>
+              <span data-lab="work">Downloading</span>
+              <span data-lab="done">Open file</span>
+            </span>
+            <span class="brim__well" aria-hidden="true">
+              <span class="brim__liquid"><span class="brim__fill"></span></span>
+              <span class="brim__stream"></span>
+              <svg class="brim__arrow" viewBox="0 0 24 24" aria-hidden="true">
+                <path class="brim__stem" d="M12 3v12"/>
+                <path class="brim__leg brim__leg--l" d="m5.5 10 6.5 6.5"/>
+                <path class="brim__leg brim__leg--r" d="m18.5 10-6.5 6.5"/>
+              </svg>
+              <svg class="brim__check" viewBox="0 0 24 24" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg>
+            </span>
+          </button>
+        </div>
+      </div>
+      <div class="card-caption"><span>02</span> COMPACT · LIQUID CHECK</div>
+    </article>
+  </section>
+
+  <footer class="foot">
+    <span><i class="dot blue"></i> CSS liquid fill</span>
+    <span><i class="dot green"></i> Stream progress</span>
+    <button id="resetAll" type="button">↻ Reset animations</button>
+  </footer>
+  <p class="hint">Click any download button to run the animation. Click “Open file” to download the demo file.</p>
+</main>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
